@@ -54,6 +54,12 @@ R = [
 ("priorizar Lidocaína 2% (FDA Categoria B).", "priorizar Lidocaína 2% (teto de 2 tubetes = julgamento clínico conservador, não limite de bula)."),
 ('Barroso WKS et al. Diretrizes Brasileiras de Hipertensão Arterial (SBC). Arq Bras Cardiol', 'Barroso WKS et al. Diretrizes Brasileiras de Hipertensão Arterial – 2020 (SBC). Arq Bras Cardiol'),
 ('Malamed SF. Manual de Anestesia Local (Handbook of Local Anesthesia), 7ª ed. Elsevier",year:"2020"', 'Malamed SF. Handbook of Local Anesthesia, 7ª ed. Elsevier/Mosby",year:"2019"'),
+# 7. Decisão do Lucas (15/12): felipressina no cardiopata = 2 tubetes (bula Citocaína, cardiopata compensado)
+('ne=3,Q="Teto coronariano conservador de Felipressina (máx. 3 tubetes / 0,162 UI)"', 'ne=2,Q="Teto conservador de Felipressina no cardiopata (máx. 2 tubetes / 0,108 UI, bula)"'),
+("Teto estrito de 0,04 mg de epinefrina (ou 3 tubetes de felipressina).", "Teto estrito de 0,04 mg de epinefrina (ou 2 tubetes de felipressina)."),
+("Máximo de 3 tubetes no cardiopata (0,162 UI)", "Máximo de 2 tubetes no cardiopata (0,108 UI)"),
+("Prilocaína 3% + Felipressina (máx. 3 tubetes).", "Prilocaína 3% + Felipressina (máx. 2 tubetes)."),
+("Prilocaína 3% + Felipressina (até 3 tubetes)", "Prilocaína 3% + Felipressina (até 2 tubetes se cardiopata)"),
 ]
 for a,b in R:
     if b in s:

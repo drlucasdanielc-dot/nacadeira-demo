@@ -75,7 +75,7 @@ Links: os de livros apontam para Google Books ou Elsevier e servem como atalho, 
 *Valores de Malamed citados de memória da 7ª ed. **[?] Conferir na tabela do livro (e na 8ª ed.)** antes de publicar. É o item mais importante a validar pessoalmente.
 
 ### 3.2 Pontos que dependem de você
-1. **Felipressina no cardiopata ("máx. 3 tubetes"):** as bulas brasileiras são internamente inconsistentes. A Citocaína diz "cardiopatas compensados: até 2 carpules" e também "ASA III/IV: felipressina 0,27 UI (até 5 carpules)". O Citanest/Prilonest só traz 0,27 UI = 5 carpules. Nosso "3" fica no meio, sem fonte. **[J] Recomendo** usar 2 (o valor mais conservador da bula) ou citar explicitamente a fonte do 3. Não alterei.
+1. **Felipressina no cardiopata ("máx. 3 tubetes"):** as bulas brasileiras são internamente inconsistentes. A Citocaína diz "cardiopatas compensados: até 2 carpules" e também "ASA III/IV: felipressina 0,27 UI (até 5 carpules)". O Citanest/Prilonest só traz 0,27 UI = 5 carpules. Nosso "3" ficava no meio, sem fonte. **DECIDIDO (Lucas, 15/12): 2 tubetes**, o valor mais conservador da bula. Aplicado na calculadora e na ficha.
 2. **Teto de 0,04 mg para todo "hipertenso ou cardiopata controlado":** Malamed aplica esse teto a DCV significativa (ASA III/IV). Hipertenso controlado ASA II tecnicamente cabe no limite padrão. **[J] Mantive o teto conservador**, mas o texto deve dizer que é escolha conservadora.
 3. **Gestante, "teto de 2 tubetes":** não é limite de bula nem de Malamed. **[J]** É julgamento conservador. Troquei o rótulo "FDA Categoria B" (o FDA abandonou as letras em 2015) por "julgamento clínico conservador". A bula da Xylestesin ainda traz "categoria B" no padrão Anvisa.
 4. **Prilocaína + paracetamol:** as bulas de Citocaína e Citanest dizem que usuários de paracetamol/fenacetina **não devem** usar o produto (risco de metemoglobinemia). As fichas recomendam prilocaína para quem usa propranolol e prescrevem paracetamol + codeína na alveolite. **[?] Decidir** se o alerta entra na calculadora.
@@ -100,7 +100,7 @@ Links: os de livros apontam para Google Books ou Elsevier e servem como atalho, 
 | 120 / 200 | Lido / Arti | Saudável | 8 / 6 tub. (teto absoluto) | OK |
 | 70 | Lido 2% 1:100k | Cardiopata | 2 tub. (0,036 mg) | OK |
 | 70 | Arti 1:200k | Cardiopata | 4 tub. (0,036 mg) | OK |
-| 70 | Prilo feli | Cardiopata | 3 tub. | [?] ver 3.2.1 |
+| 70 | Prilo feli | Cardiopata | **2 tub.** | Decidido (3.2.1) |
 | 70 / 35 | Mepi 3% | Cardiopata | 5 / 2 tub. | OK pela regra; ver 3.2.7 |
 | 70 | Lido 2% | Propranolol | Bloqueado | OK ([J] conservador) |
 | 70 | Prilo / Mepi 3% | Propranolol | 5 / 5 tub. | OK |
@@ -121,7 +121,7 @@ Sugestão para o fonte: transformar esta tabela em teste automatizado (`vitest`)
 ### Anestesia: hipertenso/cardiopata
 - **[E]** O teto de 0,04 mg de epinefrina (2 tubetes 1:100.000 ou 4 de 1:200.000) confere com Malamed e com a bula Alphacaine.
 - **[J]** As faixas de PA (≤159x99 liberado; 160-179 enxuto; ≥180x110 suspender) são coerentes com protocolos brasileiros (ex.: [protocolo municipal de Jundiaí](https://jundiai.sp.gov.br/saude/wp-content/uploads/sites/17/2023/07/atendimento-odontologico-a-pacientes-cardiopatas.pdf)). Malamed usa outras faixas (≥200/115 sem eletivo). Escolha conservadora, ok.
-- **[?]** Felipressina 3 tubetes: ver 3.2.1.
+- Felipressina no cardiopata: **2 tubetes** (decidido, ver 3.2.1).
 - **[J]** "Articaína 1:200.000 como 1ª escolha para margem maior": razoável, mas é opinião. Marcar como tal.
 
 ### Farmacologia: alérgico à penicilina
@@ -174,10 +174,11 @@ Checklist para qualquer nova ilustração: (1) plano de corte coerente com o nú
 - Dentística: Reis 2015 acrescentado; afirmações sem fonte reescritas; Baratieri "[CONFERIR]"
 - Calculadora: prilocaína 6 → **4,5 mg/kg** (bula); "FDA Categoria B" removido
 - Referências: Malamed (título/ano) e SBC (título)
+- Felipressina no cardiopata: 3 → **2 tubetes** (decisão do Lucas, 15/12)
 - Teste: o site carrega sem erros no navegador e a ficha de Farmacologia mostra o novo texto
 
 **Fora do PR** (dependem de decisão sua ou de outra frente):
-- Felipressina 2 vs. 3 tubetes (3.2.1), alerta prilocaína × paracetamol (3.2.4) e perfis combináveis (3.2.5)
+- Alerta prilocaína × paracetamol (3.2.4) e perfis combináveis (3.2.5)
 - **Preço na landing** (R$ 597 → 897 ou ocultar): faz parte da decisão de preço, que é a tarefa (2). Não mexi.
 - Promessas do hero ("valor de 1 restauração/mês", "12 encontros"): idem
 - Ilustrações: precisam ser regeradas
